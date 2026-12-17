@@ -29,6 +29,6 @@
 </p>
 <p>
   <a href="https://github.com/imranture/DurCalc"><img src="assets/project-3.svg" width="49%" alt="DurCalc"></a>
-  <a href="https://github.com/imranture/practice_stats"><img src="assets/project-4.svg" width="49%" alt="practice_stats"></a>
+  <a href="https://github.com/imranture/promptsharper"><img src="assets/project-4.svg" width="49%" alt="promptsharper"></a>
 </p>
 <!-- PROJECTS:END -->
