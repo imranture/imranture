@@ -12,7 +12,7 @@
 
 😮 Fun fact! I've lived on four continents and in five countries, so far. 
 
-📫 You can reach me by imran at alumni.rutgers.edu
+📫 You can reach me by imran.ture at rutgers.edu
 
 [Website](https://www.imranture.com/) · [LinkedIn](https://linkedin.com/in/imranture)
 
